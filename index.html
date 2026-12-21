@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>пошук фільмів</title>
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/Cyborg/bootstrap.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.7.2/dist/axios.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container py-4">
+
+        <h1 class="mb-4">пошук фільмів</h1>
+
+        <form id="search-form" class="input-group mb-4">
+            <input
+                id="search-input"
+                class="form-control"
+                placeholder="назва фільму..."
+                required
+            >
+
+            <button class="btn btn-primary" type="submit">
+                шукати
+            </button>
+        </form>
+
+        <div id="message"></div>
+
+        <div id="results" class="row g-4"></div>
+
+        <div id="details" class="mt-4"></div>
+
+    </div>
+
+</body>
+</html>
